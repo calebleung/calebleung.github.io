@@ -42,6 +42,10 @@ h2 {
     font-family : 'Noto Sans', sans-serif;
 }
 
+.email-info {
+  color: #2e3136;
+}
+
 .project {
     position: relative;
     
